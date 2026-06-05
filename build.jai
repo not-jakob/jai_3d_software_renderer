@@ -33,7 +33,7 @@ build :: () {
         options.import_path = import_path;
 
         options.output_executable_name = "GraphicsFromScratch";
-        options.intermediate_path      = "build/.temp_build_files";
+        options.intermediate_path      = ".temp_build_files";
         set_build_options_dc(.{do_output=false});
 
         if build_debug {            
