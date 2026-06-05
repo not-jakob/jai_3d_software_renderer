@@ -439,7 +439,7 @@ window_bitmap: Bitmap;
 vsync_is_on := false;
 
 font_memory :: #run -> [] u8 {
-    memory, ok := read_entire_file("Roboto-Regular.ttf");
+    memory, ok := read_entire_file("OpenSans-BoldItalic.ttf");
     assert(ok, "Could not load font file at compile time.");
 
     return cast([] u8,  memory);
